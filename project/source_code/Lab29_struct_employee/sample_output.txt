@@ -1,0 +1,12 @@
+Employee 1 - id, name, 3 salaries: 1 Amit 30000 31000 32000
+Employee 2 - id, name, 3 salaries: 2 Neha 45000 45000 46000
+Employee 3 - id, name, 3 salaries: 3 Rahul 28000 29000 30000
+Employee 4 - id, name, 3 salaries: 4 Simran 52000 53000 54000
+Employee 5 - id, name, 3 salaries: 5 Vikram 40000 41000 39000
+
+ID    Name       Month1    Month2    Month3    Average  
+1     Amit       30000     31000     32000     31000.0  
+2     Neha       45000     45000     46000     45333.3  
+3     Rahul      28000     29000     30000     29000.0  
+4     Simran     52000     53000     54000     53000.0  
+5     Vikram     40000     41000     39000     40000.0  

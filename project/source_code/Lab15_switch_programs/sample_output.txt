@@ -1,0 +1,5 @@
+Enter an alphabet: e
+e is a vowel
+
+Enter a number: -8
+-8 is negative

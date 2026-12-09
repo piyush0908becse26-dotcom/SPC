@@ -1,0 +1,9 @@
+Enter three numbers: 45 78 23
+Maximum of 45, 78 and 23 is 78
+
+Without cast : 7 / 2 = 3
+With cast    : (float)7 / 2 = 3.50
+float to int : (int)9.75 = 9
+char to int  : 'A' = 65
+int to char  : 98 = 'b'
+int to float : 7 = 7.0

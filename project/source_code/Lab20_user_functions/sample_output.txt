@@ -1,0 +1,7 @@
+Enter a number: 7
+Factorial of 7 = 5040
+7 is a prime number
+
+Enter two numbers to swap: 25 40
+Before swap: a = 25, b = 40
+After swap : a = 40, b = 25

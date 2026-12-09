@@ -1,0 +1,8 @@
+Age        = 18
+CGPA       = 8.75
+Grade      = A
+Max marks  = 100
+Tax rate   = 0.18
+Global     = 100
+Inner x    = 20
+Outer x    = 10

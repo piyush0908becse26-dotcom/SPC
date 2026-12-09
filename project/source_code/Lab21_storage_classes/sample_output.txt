@@ -1,0 +1,7 @@
+extern counter = 50
+
+Call 1: auto a = 1, static s = 1
+Call 2: auto a = 1, static s = 2
+Call 3: auto a = 1, static s = 3
+
+counter after change = 60

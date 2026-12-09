@@ -1,0 +1,10 @@
+Enter name: Aarav Sharma
+Enter age: 18
+Enter marks in three subjects: 85 78 92
+
+------ STUDENT DETAILS ------
+Name        : Aarav Sharma
+Age         : 18
+Marks       : 85.00, 78.00, 92.00
+Total       : 255.00
+Percentage  : 85.00%

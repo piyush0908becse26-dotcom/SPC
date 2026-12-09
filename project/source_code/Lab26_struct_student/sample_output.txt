@@ -1,0 +1,10 @@
+Enter number of students: 3
+Student 1 - roll, name, marks: 101 Aarav 85.5
+Student 2 - roll, name, marks: 102 Riya 91
+Student 3 - roll, name, marks: 103 Karan 76.5
+
+Roll   Name         Marks 
+---------------------------
+101    Aarav        85.5  
+102    Riya         91.0  
+103    Karan        76.5  
